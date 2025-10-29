@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    padding: 50px 0;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.title {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: -4%;
+    text-align: center;
+    width: 796px;
+    height: 58px;
+    margin: 0 auto;
+}
+
+.text {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    text-align: center;
+    width: 840px;
+    height: 56px;
+    margin: 0 auto;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+/* .products {} */
+
+.wrapper__menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.product__item {
+    width: 290px;
+    height: 440px;
+    box-shadow: 5px 5px 35px rgb(172, 170, 172);
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 10px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5px;
+}
+
+.picture {
+    padding: 7px 5px;
+}
+
+.p-together {
+    margin-right: 180px;
+    padding: 5px 0;
+}
+
+
+.bold {
+    display: block;
+    font-family: SF Pro Text;
+    font-weight: 600;
+    font-size: 10.05px;
+    line-height: 13.92px;
+    letter-spacing: -0.08px;
+    width: 57px;
+    height: 14px;
+    position: relative;
+}
+
+.bold::after {
+    content: "";
+    position: absolute;
+    background-image: url('./1-page/galichka.svg');
+    width: 8px;
+    height: 8px;
+    top: 3px;
+    left: 51px;
+}
+
+.opacity {
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 8.51px;
+    line-height: 100%;
+    letter-spacing: 0.05px;
+    width: 54px;
+    height: 11px;
+}
+
+.product__btn {
+    width: 11px;
+    height: 3px;
+}
+
+.product__image {}
+
+.product__personal {
+    display: flex;
+    gap: 10px;
+}
+
+.product__icons {}
+
+.product-circle {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-right: 45px;
+}
+
+.circle {
+    width: 5px;
+    height: 5px;
+    background-color: rgba(0, 0, 0, 0.15);
+    border-radius: 50%;
+}
+
+.product-text {
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 10.05px;
+    line-height: 13.92px;
+    letter-spacing: -0.05px;
+    padding: 7px 0 5px 30px;
+    position: relative;
+}
+
+.product-text::before {
+    content: "";
+    position: absolute;
+    background-image: url('./1-page/Oval.svg');
+    width: 13px;
+    height: 13px;
+    left: 12px;
+}
+
+.product-txt {
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 10.05px;
+    line-height: 13.92px;
+    letter-spacing: -0.08px;
+    padding: 0 0 0 12px;
+
+}
+
+.product-date {
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 8.51px;
+    line-height: 100%;
+    letter-spacing: 0.04px;
+    padding: 0 0 0 12px;
+    color: rgba(0, 0, 0, 0.4);
+}
